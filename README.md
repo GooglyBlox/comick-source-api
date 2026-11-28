@@ -35,7 +35,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | KaliScan              | `kaliscan`              | https://kaliscan.com             | Shutdown |
 | KappaBeast            | `kappabeast`            | https://kappabeast.com           | Active   |
 | Kayn Scans            | `kayn-scans`            | https://kaynscans.com            | Active   |
-| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Unstable |
+| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Active   |
 | Kenscans              | `kenscans`              | https://kencomics.com            | Active   |
 | Kero Scans            | `kero-scans`            | https://keroscans.net            | Unstable |
 | KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
@@ -88,7 +88,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | TCB Scans             | `tcb-scans`             | https://tcbonepiecechapters.com  | Active   |
 | Temple Scan           | `temple-scan`           | https://templetoons.com          | Unstable |
 | Thunderscans          | `thunderscans`          | https://en-thunderscans.com      | Active   |
-| TopManhua             | `topmanhua`             | https://manhuatop.org            | Active   |
+| TopManhua             | `topmanhua`             | https://manhuatop.org            | Unstable |
 | UTOON                 | `utoon`                 | https://utoon.net                | Shutdown |
 | Valir Scans           | `valir-scans`           | https://valirscans.org           | Active   |
 | Violetscans           | `violetscans`           | https://violetscans.org          | Active   |
