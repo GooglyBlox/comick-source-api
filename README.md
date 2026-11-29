@@ -88,7 +88,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | TCB Scans             | `tcb-scans`             | https://tcbonepiecechapters.com  | Active   |
 | Temple Scan           | `temple-scan`           | https://templetoons.com          | Unstable |
 | Thunderscans          | `thunderscans`          | https://en-thunderscans.com      | Active   |
-| TopManhua             | `topmanhua`             | https://manhuatop.org            | Unstable |
+| TopManhua             | `topmanhua`             | https://manhuatop.org            | Active   |
 | UTOON                 | `utoon`                 | https://utoon.net                | Shutdown |
 | Valir Scans           | `valir-scans`           | https://valirscans.org           | Active   |
 | Violetscans           | `violetscans`           | https://violetscans.org          | Active   |
