@@ -14,7 +14,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | AtsuMoe               | `atsumoe`               | https://atsumoe.com              | Unstable |
 | BaeToon               | `baetoon`               | https://baetoon.com              | Active   |
 | Bato                  | `bato`                  | https://bato.to                  | Shutdown |
-| Chikari               | `chikari`               | https://chikari.moe              | Active   |
+| Chikari               | `chikari`               | https://chikari.moe              | Unstable |
 | Comix                 | `comix`                 | https://comix.to                 | Unstable |
 | Danke fürs Lesen      | `danke-furs-lesen`      | https://danke.moe                | Active   |
 | DemonicScans          | `demonicscans`          | https://demonicscans.org         | Active   |
@@ -80,7 +80,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | Rokari Comics         | `rokari-comics`         | https://rokaricomics.com         | Active   |
 | RoliaScan             | `roliascan`             | https://roliascan.com            | Active   |
 | Sana Scans            | `sana-scans`            | https://sanascans.com            | Active   |
-| Scythe Scans          | `scythe-scans`          | https://scythescans.com          | Active   |
+| Scythe Scans          | `scythe-scans`          | https://scythescans.com          | Unstable |
 | Siren Scans           | `siren-scans`           | https://sirenscans.com           | Active   |
 | Spider Scans          | `spider-scans`          | https://spiderscans.xyz          | Active   |
 | Stonescape            | `stonescape`            | https://stonescape.xyz           | Active   |
@@ -95,7 +95,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | Vortex Scans          | `vortex-scans`          | https://vortexscans.org          | Active   |
 | WEBTOON               | `webtoon`               | https://www.webtoons.com         | Active   |
 | WebtoonClub           | `webtoonclub`           | https://webtoonclub.com          | Active   |
-| WeebCentral           | `weebcentral`           | https://weebcentral.com          | Active   |
+| WeebCentral           | `weebcentral`           | https://weebcentral.com          | Unstable |
 | Weebdex               | `weebdex`               | https://weebdex.org              | Shutdown |
 | WitchScans            | `witchscans`            | https://witchscans.com           | Shutdown |
 | Writers' Scans        | `writers'-scans`        | https://writerscans.com          | Active   |
