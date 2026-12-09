@@ -35,7 +35,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | KaliScan              | `kaliscan`              | https://kaliscan.com             | Shutdown |
 | KappaBeast            | `kappabeast`            | https://kappabeast.com           | Active   |
 | Kayn Scans            | `kayn-scans`            | https://kaynscans.com            | Active   |
-| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Active   |
+| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Unstable |
 | Kenscans              | `kenscans`              | https://kencomics.com            | Unstable |
 | Kero Scans            | `kero-scans`            | https://keroscans.net            | Unstable |
 | KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
@@ -76,7 +76,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | ReiManga              | `reimanga`              | https://reimanga.net             | Active   |
 | Rinko Comics          | `rinko-comics`          | https://rinkocomics.com          | Active   |
 | Ritharscans           | `ritharscans`           | https://ritharscans.com          | Active   |
-| Rizz Fables           | `rizz-fables`           | https://rizzfables.com           | Active   |
+| Rizz Fables           | `rizz-fables`           | https://rizzfables.com           | Unstable |
 | Rokari Comics         | `rokari-comics`         | https://rokaricomics.com         | Active   |
 | RoliaScan             | `roliascan`             | https://roliascan.com            | Active   |
 | Sana Scans            | `sana-scans`            | https://sanascans.com            | Active   |
