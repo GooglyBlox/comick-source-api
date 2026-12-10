@@ -35,12 +35,12 @@ Next.js API for scraping manga metadata from multiple sources.
 | KaliScan              | `kaliscan`              | https://kaliscan.com             | Shutdown |
 | KappaBeast            | `kappabeast`            | https://kappabeast.com           | Active   |
 | Kayn Scans            | `kayn-scans`            | https://kaynscans.com            | Active   |
-| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Unstable |
+| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Active   |
 | Kenscans              | `kenscans`              | https://kencomics.com            | Unstable |
 | Kero Scans            | `kero-scans`            | https://keroscans.net            | Unstable |
 | KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
 | KuraManga             | `kuramanga`             | https://kuramanga.com            | Active   |
-| LagoonScans           | `lagoonscans`           | https://lagoonscans.com          | Active   |
+| LagoonScans           | `lagoonscans`           | https://lagoonscans.com          | Unstable |
 | LHTranslation         | `lhtranslation`         | https://lhtranslation.net        | Active   |
 | LikeManga             | `likemanga`             | https://likemanga.in             | Shutdown |
 | Lua Comic             | `lua-comic`             | https://luacomic.org             | Active   |
@@ -57,14 +57,14 @@ Next.js API for scraping manga metadata from multiple sources.
 | MangaPark             | `mangapark`             | https://mangapark.io             | Shutdown |
 | MangaRead             | `mangaread`             | https://mangaread.org            | Active   |
 | Mangasushi            | `mangasushi`            | https://mangasushi.org           | Active   |
-| Mangataro             | `mangataro`             | https://mangataro.org            | Active   |
+| Mangataro             | `mangataro`             | https://mangataro.org            | Unstable |
 | MangaYY               | `mangayy`               | https://mangayy.org              | Shutdown |
 | Manhuaplus            | `manhuaplus`            | https://manhuaplus.top           | Active   |
 | ManhuaUS              | `manhuaus`              | https://manhuaus.club            | Active   |
-| Mgeko                 | `mgeko`                 | https://mgeko.cc                 | Active   |
+| Mgeko                 | `mgeko`                 | https://mgeko.cc                 | Unstable |
 | Mist Scans            | `mist-scans`            | https://mistscans.com            | Unstable |
 | MKissa                | `mkissa`                | https://mkissa.to                | Active   |
-| NovelCool             | `novelcool`             | https://www.novelcool.com        | Unstable |
+| NovelCool             | `novelcool`             | https://www.novelcool.com        | Active   |
 | Nyx Scans             | `nyx-scans`             | https://nyxscans.com             | Active   |
 | Orion Scans           | `orion-scans`           | https://orion-scans.com          | Active   |
 | Philia Scans          | `philia-scans`          | https://philiascans.org          | Active   |
