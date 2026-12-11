@@ -35,18 +35,18 @@ Next.js API for scraping manga metadata from multiple sources.
 | KaliScan              | `kaliscan`              | https://kaliscan.com             | Shutdown |
 | KappaBeast            | `kappabeast`            | https://kappabeast.com           | Active   |
 | Kayn Scans            | `kayn-scans`            | https://kaynscans.com            | Active   |
-| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Active   |
+| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Unstable |
 | Kenscans              | `kenscans`              | https://kencomics.com            | Unstable |
 | Kero Scans            | `kero-scans`            | https://keroscans.net            | Unstable |
-| KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
+| KS Group              | `ks-group`              | https://ksgroupscans.com         | Unstable |
 | KuraManga             | `kuramanga`             | https://kuramanga.com            | Active   |
 | LagoonScans           | `lagoonscans`           | https://lagoonscans.com          | Unstable |
-| LHTranslation         | `lhtranslation`         | https://lhtranslation.net        | Active   |
+| LHTranslation         | `lhtranslation`         | https://lhtranslation.net        | Unstable |
 | LikeManga             | `likemanga`             | https://likemanga.in             | Shutdown |
 | Lua Comic             | `lua-comic`             | https://luacomic.org             | Active   |
 | Luminare Translations | `luminare-translations` | https://luminaretranslations.com | Active   |
 | Madarascans           | `madarascans`           | https://madarascans.net          | Active   |
-| Magus Manga           | `magus-manga`           | https://magustoon.org            | Active   |
+| Magus Manga           | `magus-manga`           | https://magustoon.org            | Unstable |
 | Mangaball             | `mangaball`             | https://mangaball.com            | Unstable |
 | MangaCloud            | `mangacloud`            | https://mangacloud.org           | Unstable |
 | MangaDex              | `mangadex`              | https://mangadex.org             | Active   |
@@ -57,7 +57,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | MangaPark             | `mangapark`             | https://mangapark.io             | Shutdown |
 | MangaRead             | `mangaread`             | https://mangaread.org            | Active   |
 | Mangasushi            | `mangasushi`            | https://mangasushi.org           | Active   |
-| Mangataro             | `mangataro`             | https://mangataro.org            | Unstable |
+| Mangataro             | `mangataro`             | https://mangataro.org            | Active   |
 | MangaYY               | `mangayy`               | https://mangayy.org              | Shutdown |
 | Manhuaplus            | `manhuaplus`            | https://manhuaplus.top           | Active   |
 | ManhuaUS              | `manhuaus`              | https://manhuaus.club            | Active   |
