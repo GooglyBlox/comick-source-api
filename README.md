@@ -38,10 +38,10 @@ Next.js API for scraping manga metadata from multiple sources.
 | KDT Scans             | `kdt-scans`             | https://silentquill.net          | Unstable |
 | Kenscans              | `kenscans`              | https://kencomics.com            | Unstable |
 | Kero Scans            | `kero-scans`            | https://keroscans.net            | Unstable |
-| KS Group              | `ks-group`              | https://ksgroupscans.com         | Unstable |
+| KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
 | KuraManga             | `kuramanga`             | https://kuramanga.com            | Active   |
 | LagoonScans           | `lagoonscans`           | https://lagoonscans.com          | Unstable |
-| LHTranslation         | `lhtranslation`         | https://lhtranslation.net        | Unstable |
+| LHTranslation         | `lhtranslation`         | https://lhtranslation.net        | Active   |
 | LikeManga             | `likemanga`             | https://likemanga.in             | Shutdown |
 | Lua Comic             | `lua-comic`             | https://luacomic.org             | Active   |
 | Luminare Translations | `luminare-translations` | https://luminaretranslations.com | Active   |
@@ -61,7 +61,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | MangaYY               | `mangayy`               | https://mangayy.org              | Shutdown |
 | Manhuaplus            | `manhuaplus`            | https://manhuaplus.top           | Active   |
 | ManhuaUS              | `manhuaus`              | https://manhuaus.club            | Active   |
-| Mgeko                 | `mgeko`                 | https://mgeko.cc                 | Unstable |
+| Mgeko                 | `mgeko`                 | https://mgeko.cc                 | Active   |
 | Mist Scans            | `mist-scans`            | https://mistscans.com            | Unstable |
 | MKissa                | `mkissa`                | https://mkissa.to                | Active   |
 | NovelCool             | `novelcool`             | https://www.novelcool.com        | Active   |
