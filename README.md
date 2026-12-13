@@ -41,7 +41,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
 | KuraManga             | `kuramanga`             | https://kuramanga.com            | Active   |
 | LagoonScans           | `lagoonscans`           | https://lagoonscans.com          | Unstable |
-| LHTranslation         | `lhtranslation`         | https://lhtranslation.net        | Active   |
+| LHTranslation         | `lhtranslation`         | https://lhtranslation.net        | Unstable |
 | LikeManga             | `likemanga`             | https://likemanga.in             | Shutdown |
 | Lua Comic             | `lua-comic`             | https://luacomic.org             | Active   |
 | Luminare Translations | `luminare-translations` | https://luminaretranslations.com | Active   |
