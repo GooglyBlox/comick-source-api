@@ -8,7 +8,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | --------------------- | ----------------------- | -------------------------------- | -------- |
 | Arven Comics          | `arven-comics`          | https://arvencomics.com          | Shutdown |
 | Arya Scans            | `arya-scans`            | https://brainrotcomics.com       | Unstable |
-| Asmodeus Scans        | `asmodeus-scans`        | https://asmotoon.com             | Active   |
+| Asmodeus Scans        | `asmodeus-scans`        | https://asmotoon.com             | Unstable |
 | AsuraScan             | `asurascan`             | https://asurascans.com           | Active   |
 | Athrea Scans          | `athrea-scans`          | https://athreascans.com          | Active   |
 | AtsuMoe               | `atsumoe`               | https://atsumoe.com              | Unstable |
@@ -41,7 +41,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
 | KuraManga             | `kuramanga`             | https://kuramanga.com            | Active   |
 | LagoonScans           | `lagoonscans`           | https://lagoonscans.com          | Unstable |
-| LHTranslation         | `lhtranslation`         | https://lhtranslation.net        | Unstable |
+| LHTranslation         | `lhtranslation`         | https://lhtranslation.net        | Active   |
 | LikeManga             | `likemanga`             | https://likemanga.in             | Shutdown |
 | Lua Comic             | `lua-comic`             | https://luacomic.org             | Active   |
 | Luminare Translations | `luminare-translations` | https://luminaretranslations.com | Active   |
@@ -81,7 +81,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | RoliaScan             | `roliascan`             | https://roliascan.com            | Active   |
 | Sana Scans            | `sana-scans`            | https://sanascans.com            | Active   |
 | Scythe Scans          | `scythe-scans`          | https://scythescans.com          | Active   |
-| Siren Scans           | `siren-scans`           | https://sirenscans.com           | Active   |
+| Siren Scans           | `siren-scans`           | https://sirenscans.com           | Unstable |
 | Spider Scans          | `spider-scans`          | https://spiderscans.xyz          | Active   |
 | Stonescape            | `stonescape`            | https://stonescape.xyz           | Active   |
 | Swarm                 | `swarm`                 | https://swarm.ws                 | Active   |
