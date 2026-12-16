@@ -8,7 +8,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | --------------------- | ----------------------- | -------------------------------- | -------- |
 | Arven Comics          | `arven-comics`          | https://arvencomics.com          | Shutdown |
 | Arya Scans            | `arya-scans`            | https://brainrotcomics.com       | Unstable |
-| Asmodeus Scans        | `asmodeus-scans`        | https://asmotoon.com             | Unstable |
+| Asmodeus Scans        | `asmodeus-scans`        | https://asmotoon.com             | Active   |
 | AsuraScan             | `asurascan`             | https://asurascans.com           | Active   |
 | Athrea Scans          | `athrea-scans`          | https://athreascans.com          | Active   |
 | AtsuMoe               | `atsumoe`               | https://atsumoe.com              | Unstable |
@@ -17,7 +17,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | Chikari               | `chikari`               | https://chikari.moe              | Unstable |
 | Comix                 | `comix`                 | https://comix.to                 | Unstable |
 | Danke fürs Lesen      | `danke-furs-lesen`      | https://danke.moe                | Active   |
-| DemonicScans          | `demonicscans`          | https://demonicscans.org         | Active   |
+| DemonicScans          | `demonicscans`          | https://demonicscans.org         | Unstable |
 | Diva Scans            | `diva-scans`            | https://divascans.org            | Active   |
 | Drake Scans           | `drake-scans`           | https://drakecomic.net           | Active   |
 | Dynasty Reader        | `dynasty-reader`        | https://dynasty-scans.com        | Active   |
@@ -31,11 +31,11 @@ Next.js API for scraping manga metadata from multiple sources.
 | Greed Scans           | `greed-scans`           | https://greedscans.org           | Unstable |
 | Hachirumi             | `hachirumi`             | https://hachirumi.com            | Active   |
 | Hades Scans           | `hades-scans`           | https://hadesscans.com           | Shutdown |
-| Hive Toon             | `hive-toon`             | https://hivetoons.org            | Active   |
+| Hive Toon             | `hive-toon`             | https://hivetoons.org            | Unstable |
 | KaliScan              | `kaliscan`              | https://kaliscan.com             | Shutdown |
 | KappaBeast            | `kappabeast`            | https://kappabeast.com           | Active   |
 | Kayn Scans            | `kayn-scans`            | https://kaynscans.com            | Active   |
-| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Unstable |
+| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Active   |
 | Kenscans              | `kenscans`              | https://kencomics.com            | Unstable |
 | Kero Scans            | `kero-scans`            | https://keroscans.net            | Unstable |
 | KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
@@ -81,7 +81,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | RoliaScan             | `roliascan`             | https://roliascan.com            | Active   |
 | Sana Scans            | `sana-scans`            | https://sanascans.com            | Active   |
 | Scythe Scans          | `scythe-scans`          | https://scythescans.com          | Active   |
-| Siren Scans           | `siren-scans`           | https://sirenscans.com           | Unstable |
+| Siren Scans           | `siren-scans`           | https://sirenscans.com           | Active   |
 | Spider Scans          | `spider-scans`          | https://spiderscans.xyz          | Active   |
 | Stonescape            | `stonescape`            | https://stonescape.xyz           | Active   |
 | Swarm                 | `swarm`                 | https://swarm.ws                 | Active   |
