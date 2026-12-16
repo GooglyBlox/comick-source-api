@@ -17,7 +17,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | Chikari               | `chikari`               | https://chikari.moe              | Unstable |
 | Comix                 | `comix`                 | https://comix.to                 | Unstable |
 | Danke fürs Lesen      | `danke-furs-lesen`      | https://danke.moe                | Active   |
-| DemonicScans          | `demonicscans`          | https://demonicscans.org         | Unstable |
+| DemonicScans          | `demonicscans`          | https://demonicscans.org         | Active   |
 | Diva Scans            | `diva-scans`            | https://divascans.org            | Active   |
 | Drake Scans           | `drake-scans`           | https://drakecomic.net           | Active   |
 | Dynasty Reader        | `dynasty-reader`        | https://dynasty-scans.com        | Active   |
@@ -92,7 +92,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | UTOON                 | `utoon`                 | https://utoon.net                | Shutdown |
 | Valir Scans           | `valir-scans`           | https://valirscans.org           | Active   |
 | Violetscans           | `violetscans`           | https://violetscans.org          | Active   |
-| Vortex Scans          | `vortex-scans`          | https://vortexscans.org          | Active   |
+| Vortex Scans          | `vortex-scans`          | https://vortexscans.org          | Unstable |
 | WEBTOON               | `webtoon`               | https://www.webtoons.com         | Active   |
 | WebtoonClub           | `webtoonclub`           | https://webtoonclub.com          | Active   |
 | WeebCentral           | `weebcentral`           | https://weebcentral.com          | Active   |
