@@ -64,7 +64,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | Mgeko                 | `mgeko`                 | https://mgeko.cc                 | Active   |
 | Mist Scans            | `mist-scans`            | https://mistscans.com            | Unstable |
 | MKissa                | `mkissa`                | https://mkissa.to                | Active   |
-| NovelCool             | `novelcool`             | https://www.novelcool.com        | Active   |
+| NovelCool             | `novelcool`             | https://www.novelcool.com        | Unstable |
 | Nyx Scans             | `nyx-scans`             | https://nyxscans.com             | Active   |
 | Orion Scans           | `orion-scans`           | https://orion-scans.com          | Active   |
 | Philia Scans          | `philia-scans`          | https://philiascans.org          | Active   |
