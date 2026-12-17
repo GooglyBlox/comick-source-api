@@ -31,7 +31,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | Greed Scans           | `greed-scans`           | https://greedscans.org           | Unstable |
 | Hachirumi             | `hachirumi`             | https://hachirumi.com            | Active   |
 | Hades Scans           | `hades-scans`           | https://hadesscans.com           | Shutdown |
-| Hive Toon             | `hive-toon`             | https://hivetoons.org            | Unstable |
+| Hive Toon             | `hive-toon`             | https://hivetoons.org            | Active   |
 | KaliScan              | `kaliscan`              | https://kaliscan.com             | Shutdown |
 | KappaBeast            | `kappabeast`            | https://kappabeast.com           | Active   |
 | Kayn Scans            | `kayn-scans`            | https://kaynscans.com            | Active   |
@@ -64,8 +64,8 @@ Next.js API for scraping manga metadata from multiple sources.
 | Mgeko                 | `mgeko`                 | https://mgeko.cc                 | Active   |
 | Mist Scans            | `mist-scans`            | https://mistscans.com            | Unstable |
 | MKissa                | `mkissa`                | https://mkissa.to                | Active   |
-| NovelCool             | `novelcool`             | https://www.novelcool.com        | Unstable |
-| Nyx Scans             | `nyx-scans`             | https://nyxscans.com             | Active   |
+| NovelCool             | `novelcool`             | https://www.novelcool.com        | Active   |
+| Nyx Scans             | `nyx-scans`             | https://nyxscans.com             | Unstable |
 | Orion Scans           | `orion-scans`           | https://orion-scans.com          | Active   |
 | Philia Scans          | `philia-scans`          | https://philiascans.org          | Active   |
 | Project Suki          | `project-suki`          | https://projectsuki.com          | Active   |
