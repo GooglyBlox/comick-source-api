@@ -26,7 +26,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | Falcon Scans          | `falcon-scans`          | https://falconscans.com          | Shutdown |
 | Firescans             | `firescans`             | https://firescans.xyz            | Shutdown |
 | FlameComics           | `flamecomics`           | https://flamecomics.xyz          | Active   |
-| Galaxy Degen Scans    | `galaxy-degen-scans`    | https://gdscans.com              | Active   |
+| Galaxy Degen Scans    | `galaxy-degen-scans`    | https://gdscans.com              | Unstable |
 | Genz Toons            | `genz-toons`            | https://genztoons.org            | Unstable |
 | Greed Scans           | `greed-scans`           | https://greedscans.org           | Unstable |
 | Hachirumi             | `hachirumi`             | https://hachirumi.com            | Active   |
@@ -35,7 +35,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | KaliScan              | `kaliscan`              | https://kaliscan.com             | Shutdown |
 | KappaBeast            | `kappabeast`            | https://kappabeast.com           | Active   |
 | Kayn Scans            | `kayn-scans`            | https://kaynscans.com            | Active   |
-| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Unstable |
+| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Active   |
 | Kenscans              | `kenscans`              | https://kencomics.com            | Unstable |
 | Kero Scans            | `kero-scans`            | https://keroscans.net            | Unstable |
 | KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
@@ -64,7 +64,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | Mgeko                 | `mgeko`                 | https://mgeko.cc                 | Active   |
 | Mist Scans            | `mist-scans`            | https://mistscans.com            | Unstable |
 | MKissa                | `mkissa`                | https://mkissa.to                | Active   |
-| NovelCool             | `novelcool`             | https://www.novelcool.com        | Unstable |
+| NovelCool             | `novelcool`             | https://www.novelcool.com        | Active   |
 | Nyx Scans             | `nyx-scans`             | https://nyxscans.com             | Active   |
 | Orion Scans           | `orion-scans`           | https://orion-scans.com          | Active   |
 | Philia Scans          | `philia-scans`          | https://philiascans.org          | Active   |
