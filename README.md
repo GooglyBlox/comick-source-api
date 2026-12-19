@@ -35,10 +35,10 @@ Next.js API for scraping manga metadata from multiple sources.
 | KaliScan              | `kaliscan`              | https://kaliscan.com             | Shutdown |
 | KappaBeast            | `kappabeast`            | https://kappabeast.com           | Active   |
 | Kayn Scans            | `kayn-scans`            | https://kaynscans.com            | Active   |
-| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Unstable |
+| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Active   |
 | Kenscans              | `kenscans`              | https://kencomics.com            | Unstable |
 | Kero Scans            | `kero-scans`            | https://keroscans.net            | Unstable |
-| KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
+| KS Group              | `ks-group`              | https://ksgroupscans.com         | Unstable |
 | KuraManga             | `kuramanga`             | https://kuramanga.com            | Active   |
 | LagoonScans           | `lagoonscans`           | https://lagoonscans.com          | Unstable |
 | LHTranslation         | `lhtranslation`         | https://lhtranslation.net        | Active   |
@@ -56,7 +56,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | Mangaloom             | `mangaloom`             | https://mangaloom.com            | Shutdown |
 | MangaPark             | `mangapark`             | https://mangapark.io             | Shutdown |
 | MangaRead             | `mangaread`             | https://mangaread.org            | Active   |
-| Mangasushi            | `mangasushi`            | https://mangasushi.org           | Active   |
+| Mangasushi            | `mangasushi`            | https://mangasushi.org           | Unstable |
 | Mangataro             | `mangataro`             | https://mangataro.org            | Active   |
 | MangaYY               | `mangayy`               | https://mangayy.org              | Shutdown |
 | Manhuaplus            | `manhuaplus`            | https://manhuaplus.top           | Active   |
