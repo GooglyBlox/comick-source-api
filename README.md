@@ -12,7 +12,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | AsuraScan             | `asurascan`             | https://asurascans.com           | Active   |
 | Athrea Scans          | `athrea-scans`          | https://athreascans.com          | Active   |
 | AtsuMoe               | `atsumoe`               | https://atsumoe.com              | Unstable |
-| BaeToon               | `baetoon`               | https://baetoon.com              | Active   |
+| BaeToon               | `baetoon`               | https://baetoon.com              | Unstable |
 | Bato                  | `bato`                  | https://bato.to                  | Shutdown |
 | Chikari               | `chikari`               | https://chikari.moe              | Unstable |
 | Comix                 | `comix`                 | https://comix.to                 | Unstable |
@@ -35,7 +35,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | KaliScan              | `kaliscan`              | https://kaliscan.com             | Shutdown |
 | KappaBeast            | `kappabeast`            | https://kappabeast.com           | Active   |
 | Kayn Scans            | `kayn-scans`            | https://kaynscans.com            | Active   |
-| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Active   |
+| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Unstable |
 | Kenscans              | `kenscans`              | https://kencomics.com            | Unstable |
 | Kero Scans            | `kero-scans`            | https://keroscans.net            | Unstable |
 | KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
@@ -92,7 +92,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | UTOON                 | `utoon`                 | https://utoon.net                | Shutdown |
 | Valir Scans           | `valir-scans`           | https://valirscans.org           | Active   |
 | Violetscans           | `violetscans`           | https://violetscans.org          | Active   |
-| Vortex Scans          | `vortex-scans`          | https://vortexscans.org          | Unstable |
+| Vortex Scans          | `vortex-scans`          | https://vortexscans.org          | Active   |
 | WEBTOON               | `webtoon`               | https://www.webtoons.com         | Active   |
 | WebtoonClub           | `webtoonclub`           | https://webtoonclub.com          | Unstable |
 | WeebCentral           | `weebcentral`           | https://weebcentral.com          | Active   |
