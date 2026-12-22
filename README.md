@@ -95,7 +95,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | Vortex Scans          | `vortex-scans`          | https://vortexscans.org          | Active   |
 | WEBTOON               | `webtoon`               | https://www.webtoons.com         | Active   |
 | WebtoonClub           | `webtoonclub`           | https://webtoonclub.com          | Unstable |
-| WeebCentral           | `weebcentral`           | https://weebcentral.com          | Active   |
+| WeebCentral           | `weebcentral`           | https://weebcentral.com          | Unstable |
 | Weebdex               | `weebdex`               | https://weebdex.org              | Shutdown |
 | WitchScans            | `witchscans`            | https://witchscans.com           | Shutdown |
 | Writers' Scans        | `writers'-scans`        | https://writerscans.com          | Active   |
