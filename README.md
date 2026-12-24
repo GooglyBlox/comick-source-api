@@ -12,7 +12,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | AsuraScan             | `asurascan`             | https://asurascans.com           | Active   |
 | Athrea Scans          | `athrea-scans`          | https://athreascans.com          | Active   |
 | AtsuMoe               | `atsumoe`               | https://atsumoe.com              | Unstable |
-| BaeToon               | `baetoon`               | https://baetoon.com              | Unstable |
+| BaeToon               | `baetoon`               | https://baetoon.com              | Active   |
 | Bato                  | `bato`                  | https://bato.to                  | Shutdown |
 | Chikari               | `chikari`               | https://chikari.moe              | Unstable |
 | Comix                 | `comix`                 | https://comix.to                 | Unstable |
@@ -35,7 +35,7 @@ Next.js API for scraping manga metadata from multiple sources.
 | KaliScan              | `kaliscan`              | https://kaliscan.com             | Shutdown |
 | KappaBeast            | `kappabeast`            | https://kappabeast.com           | Active   |
 | Kayn Scans            | `kayn-scans`            | https://kaynscans.com            | Active   |
-| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Unstable |
+| KDT Scans             | `kdt-scans`             | https://silentquill.net          | Active   |
 | Kenscans              | `kenscans`              | https://kencomics.com            | Unstable |
 | Kero Scans            | `kero-scans`            | https://keroscans.net            | Unstable |
 | KS Group              | `ks-group`              | https://ksgroupscans.com         | Active   |
